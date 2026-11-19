@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071427">
+  <meta name="description" content="داليكس يجمع الحاسبات والأدوات والخدمات اليومية في تطبيق واحد على Android.">
+  <title>DaliX — حياتك أسهل</title>
+  <link rel="canonical" href="https://muhammed2del-jpg.github.io/">
+  <style>
+    @font-face {
+      font-family: Cairo;
+      src: url("assets/cairo-variable.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 200 1000;
+      font-display: swap;
+    }
+    :root { color-scheme: dark; font-family: Cairo, Tahoma, sans-serif; background: #071427; color: #f3f7ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; background: radial-gradient(ellipse at 85% 15%, #123a70 0, transparent 55%), #071427; }
+    a { color: inherit; text-underline-offset: .3em; }
+    a:focus-visible { outline: 3px solid #ffbf4a; outline-offset: 6px; }
+    .page { max-width: 1100px; margin-inline: auto; padding: 32px clamp(24px, 5vw, 64px); }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .name { font-size: 24px; font-weight: 800; letter-spacing: -.06em; direction: ltr; }
+    .name span { color: #ffb64a; }
+    header a { color: #c6d5ed; font-size: 14px; text-decoration: none; }
+    main { padding-block: clamp(56px, 11vw, 118px) 68px; }
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 64px; }
+    h1 { margin: 0 0 20px; font-size: clamp(38px, 6vw, 64px); font-weight: 800; line-height: 1.55; letter-spacing: -.04em; }
+    .intro { color: #c6d5ed; font-size: 18px; line-height: 2; margin: 0 0 30px; max-width: 33em; }
+    .download { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 10px 27px; border: 1px solid #6db8ff; border-radius: 12px; background: linear-gradient(135deg, #087dff, #075add); font-size: 16px; font-weight: 700; text-decoration: none; box-shadow: 0 12px 40px #0063ff22; }
+    .download:hover { background: #1686ff; }
+    .art { padding: 25px 20px; border: 1px solid #c9e3ff; border-radius: 28px; background: linear-gradient(145deg, #f6faff, #d2e7ff); box-shadow: 0 24px 85px #0003; }
+    .art img { display: block; width: 100%; height: auto; }
+    .tools { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 54px; padding-block: 24px; border-top: 1px solid #2b4261; border-bottom: 1px solid #2b4261; color: #c6d5ed; font-size: 15px; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; color: #97aeca; font-size: 13px; }
+    footer p { margin: 0; }
+    @media (max-width: 700px) {
+      .page { padding: 24px; }
+      main { padding-block: 56px 40px; }
+      .hero { grid-template-columns: 1fr; gap: 32px; }
+      .art { max-width: 340px; justify-self: center; width: 100%; grid-row: 1; }
+      h1 { font-size: clamp(32px, 9vw, 45px); }
+      .intro { font-size: 16px; }
+      .tools { margin-top: 36px; gap: 12px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="name" aria-label="DaliX">Dali<span>X</span></div>
+      <a href="https://muhammed2del-jpg.github.io/dalix-privacy-policy/">سياسة الخصوصية</a>
+    </header>
+    <main>
+      <div class="hero">
+        <div>
+          <h1>يومك أبسط<br>مع داليكس.</h1>
+          <p class="intro">الحاسبات والأدوات والخدمات اليومية في مكان واحد. اكتشف داليكس على هاتفك بنظام Android.</p>
+          <a class="download" href="https://play.google.com/store/apps/details?id=com.daleel.egypt">حمّل التطبيق من Google Play</a>
+        </div>
+        <div class="art">
+          <img src="assets/dalix-wordmark.png" width="2172" height="724" alt="داليكس — حياتك أسهل" fetchpriority="high">
+        </div>
+      </div>
+      <div class="tools" aria-label="من أدوات التطبيق">
+        <span>الحاسبات المالية</span>
+        <span>التواريخ والتحويلات</span>
+        <span>الأدوات الإسلامية</span>
+        <span>الخدمات اليومية</span>
+      </div>
+    </main>
+    <footer>
+      <p>DaliX — أدوات وخدمات يومية</p>
+      <a href="https://muhammed2del-jpg.github.io/dalix-privacy-policy/en/" lang="en" dir="ltr">Privacy policy in English</a>
+    </footer>
+  </div>
+</body>
+</html>
